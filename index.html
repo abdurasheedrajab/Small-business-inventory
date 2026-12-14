@@ -1,133 +1,96 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101a35">
-<title>EasyBusiness</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EasyBusiness | Sell • Manage • Grow</title>
 <style>
-:root{--navy:#101a35;--navy2:#172544;--gold:#ffc629;--gold2:#f3a900;--ink:#111b36;--muted:#66718d;--paper:#fff;--page:#f3f5fb;--line:#dce2f1;--soft:#f0f2fa;--green:#13864b;--red:#d93645;--blue:#2359df;--shadow:0 12px 30px rgba(18,31,65,.09)}
-*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font-family:Arial,Helvetica,sans-serif}button,input,select{font:inherit}button{cursor:pointer}.app{min-height:100vh}.top{background:var(--navy);color:white;padding:16px max(16px,calc((100% - 1200px)/2));border-bottom:4px solid var(--gold)}.brandrow{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:12px;min-width:0}.logo{width:56px;height:56px;border-radius:16px;background:linear-gradient(145deg,#ffe17a,#f3a900);display:grid;place-items:center;color:#111b36;font-size:29px;box-shadow:0 6px 18px #0004}.shopname{font-family:Georgia,serif;font-size:clamp(23px,4vw,38px);font-weight:bold;line-height:1.1;overflow-wrap:anywhere}.tagline{color:#d9deeb;margin-top:5px;font-size:13px;letter-spacing:.5px}.topright{display:flex;align-items:center;gap:10px}.round{border:1px solid #d6a81e;background:transparent;color:#fff;border-radius:50%;width:43px;height:43px;font-size:20px}.profile{width:43px;height:43px;border-radius:50%;object-fit:cover;background:#e6eaf5;border:2px solid var(--gold)}.nav{display:flex;gap:6px;overflow-x:auto;margin-top:18px;padding:5px;background:#1b2949;border-radius:17px;scrollbar-width:none}.nav button{border:0;background:transparent;color:#fff;border-radius:13px;padding:12px 15px;white-space:nowrap;flex:1;min-width:max-content;font-weight:700}.nav button.active{background:linear-gradient(135deg,#ffdb62,#ffb900);color:#17213a}.nav button span{margin-right:7px}.wrap{max-width:1200px;margin:22px auto;padding:0 16px}.pagehead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 16px}.pagehead h1{font-size:clamp(23px,3vw,32px);margin:0}.date{color:var(--muted);font-size:13px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}.stat{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:15px;box-shadow:var(--shadow)}.stat small{display:block;color:var(--muted);margin-bottom:7px}.stat strong{font-size:clamp(18px,2.5vw,25px)}.panel{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:var(--shadow);margin-bottom:16px}.paneltitle{display:flex;align-items:center;gap:12px;margin-bottom:17px}.panelicon{width:48px;height:48px;border-radius:15px;background:#fff0bf;display:grid;place-items:center;font-size:25px;color:#17213a}.paneltitle h2{margin:0;font-size:25px}.paneltitle p{margin:4px 0 0;color:var(--muted);font-size:14px}.fieldlabel{display:block;font-weight:700;margin:13px 0 7px}.input,select{width:100%;padding:14px 13px;border:1.5px solid var(--line);border-radius:13px;background:#fff;color:var(--ink);outline:none;min-height:49px}.input:focus,select:focus{border-color:#dca900;box-shadow:0 0 0 3px #ffc62930}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.qtyrow{display:flex;align-items:center;justify-content:space-between;border:1.5px solid var(--line);border-radius:13px;padding:6px}.qtyrow button{border:0;background:#fff0bf;color:#17213a;border-radius:10px;width:43px;height:42px;font-size:23px;font-weight:bold}.qtyrow strong{font-size:22px}.changebox{margin-top:16px;background:#e5f8eb;border:1px solid #a5e7b9;border-radius:15px;padding:14px;text-align:center;color:#08733c}.changebox small{font-weight:bold}.changebox strong{display:block;font-size:30px;margin-top:3px}.customerbox{background:#f1f2fa;border-radius:16px;padding:14px;margin-top:16px}.customerbox h3{margin:0 0 3px;font-size:16px}.customerbox p{margin:0 0 10px;color:var(--muted);font-size:12px}.complete{width:100%;border:0;border-radius:16px;background:linear-gradient(100deg,#ffd84f,#ffb400);color:#111b36;font-weight:800;font-size:19px;padding:17px;margin-top:17px;box-shadow:0 7px 15px #e8b12c55}.complete:active{transform:translateY(1px)}.hint{font-size:12px;color:var(--muted);margin-top:9px}.receipt{display:none;border:2px dashed #aab3c7;border-radius:16px;padding:20px;margin-top:18px;background:#fff;color:#111}.receipt.show{display:block}.receipt h2{text-align:center;margin:0 0 4px;font-family:Georgia,serif}.receipt .center{text-align:center}.receipt hr{border:0;border-top:1px dashed #9aa3b5;margin:12px 0}.receipt table{width:100%;border-collapse:collapse;font-size:13px}.receipt td,.receipt th{text-align:left;padding:6px 2px}.receipt .right{text-align:right}.receipt .total{font-size:18px;font-weight:bold}.receipt-actions{display:flex;gap:9px;margin-top:12px}.btn{border:1px solid var(--line);background:#fff;color:var(--ink);padding:11px 14px;border-radius:11px;font-weight:700}.btn.primary{background:var(--navy);color:#fff;border-color:var(--navy)}.btn.gold{background:var(--gold);border-color:var(--gold);color:#17213a}.btn.danger{color:var(--red)}.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:14px}.toolbar .input{flex:1;min-width:180px}.tablewrap{overflow-x:auto}table.data{width:100%;border-collapse:collapse;min-width:520px}table.data th,table.data td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);font-size:14px}table.data th{color:var(--muted);font-size:12px;text-transform:uppercase}.pill{display:inline-block;padding:5px 9px;border-radius:20px;background:#e3f6e9;color:#08733c;font-size:12px;font-weight:bold}.pill.low{background:#fff0d8;color:#9a5b00}.empty{padding:25px;text-align:center;color:var(--muted)}.notice{padding:13px 15px;background:#fff7df;border:1px solid #f2d98d;border-radius:13px;color:#6d5200;font-size:13px;line-height:1.5}.guide li{margin:10px 0;line-height:1.5}.settingsrow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}.settingsrow:last-child{border:0}.switch{width:48px;height:27px;border:0;border-radius:20px;background:#b8c0d0;padding:3px}.switch:after{content:"";display:block;width:21px;height:21px;background:white;border-radius:50%;transition:.2s}.switch.on{background:#dba900}.switch.on:after{transform:translateX(21px)}.hidden{display:none!important}.login{max-width:440px;margin:8vh auto;padding:20px}.login .panel{padding:25px}.login h1{font-family:Georgia,serif}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#14213d;color:#fff;padding:12px 18px;border-radius:12px;box-shadow:var(--shadow);z-index:20;max-width:90%;text-align:center}.modalback{position:fixed;inset:0;background:#0008;display:grid;place-items:center;padding:15px;z-index:30}.modal{background:#fff;border-radius:18px;padding:20px;width:min(430px,100%);max-height:90vh;overflow:auto}.modal h3{margin-top:0}.modalactions{display:flex;justify-content:flex-end;gap:8px;margin-top:16px}.dark{--paper:#17233e;--page:#0c1428;--ink:#f3f5fc;--muted:#b5bfd5;--line:#344260;--soft:#263452;--shadow:0 10px 28px #0003}.dark .input,.dark select,.dark .btn{background:#101a31;color:#f3f5fc;border-color:#3a4968}.dark .qtyrow{border-color:#3a4968}.dark .qtyrow button{background:#39435c;color:#fff}.dark .customerbox{background:#222f4c}.dark .receipt{background:#fff;color:#111}.dark .stat,.dark .panel{background:var(--paper)}.dark .changebox{background:#153b2b;color:#b5f0c9;border-color:#276644}
-@media(min-width:850px){.workflowgrid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}.workflowgrid .panel{margin-bottom:0}.maincol{min-width:0}}
-@media(max-width:600px){.top{padding:13px 12px}.logo{width:46px;height:46px;font-size:24px}.shopname{font-size:23px}.tagline{font-size:11px}.nav{margin-top:13px}.nav button{padding:11px 12px;font-size:13px}.wrap{padding:0 11px;margin:14px auto}.panel{padding:15px;border-radius:18px}.stats{gap:7px}.stat{padding:10px;border-radius:13px}.stat small{font-size:11px}.stat strong{font-size:16px}.grid2{gap:9px}.paneltitle h2{font-size:21px}.panelicon{width:42px;height:42px}.pagehead h1{font-size:23px}.date{font-size:11px}.complete{font-size:17px}.receipt-actions{flex-wrap:wrap}.receipt-actions button{flex:1}}
-@media print{body{background:#fff!important}.top,.nav,.wrap>*:not(#receiptPanel),#receiptPanel .receipt-actions,.toast{display:none!important}#receiptPanel{display:block!important;border:0;box-shadow:none;margin:0;padding:0}.receipt{display:block!important;border:0;padding:0;margin:0}.receipt-actions{display:none!important}}
+:root{--navy:#071633;--navy2:#102650;--gold:#f6bd19;--gold2:#ffda55;--ink:#101d3c;--muted:#6d7892;--paper:#fff;--bg:#eef2fb;--line:#d9e1f3;--green:#14783e;--red:#b52c37;--shadow:0 12px 32px #07163318}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Arial,Helvetica,sans-serif;color:var(--ink)}button,input,select{font:inherit}button{cursor:pointer}
+.hidden{display:none!important}.auth-wrap{min-height:100vh;display:grid;place-items:center;padding:22px;background:radial-gradient(circle at top right,#203f78 0,transparent 40%),linear-gradient(135deg,#06132d,#102955)}
+.auth-card{width:min(460px,100%);background:#fff;border-radius:24px;padding:30px;box-shadow:0 22px 70px #0005}.brand{text-align:center;color:var(--navy);font-weight:900;font-size:27px;letter-spacing:-1px}.brand span{color:#d69d00}.tag{text-align:center;color:var(--muted);margin:6px 0 24px}.auth-card h2{margin:0 0 8px}.sub{color:var(--muted);font-size:14px;margin:0 0 20px}.field{display:flex;flex-direction:column;gap:7px;margin:13px 0}.field label{font-weight:700;font-size:13px}.field input,.field select,.control{border:1px solid var(--line);border-radius:12px;padding:13px 14px;background:#fff;color:var(--ink);width:100%;outline:none}.field input:focus,.control:focus{border-color:#d6a300;box-shadow:0 0 0 3px #f6bd1928}.primary{border:0;border-radius:13px;padding:14px 18px;background:linear-gradient(110deg,var(--gold),#ff9f00);font-weight:900;color:#111c36;box-shadow:0 6px 16px #d99c2638}.primary:hover{filter:brightness(1.04)}.wide{width:100%}.switch{text-align:center;color:var(--muted);font-size:14px;margin:18px 0 0}.link{border:0;background:none;color:#9a7000;font-weight:800}.notice{padding:11px 13px;border-radius:10px;background:#fff5d8;color:#745400;font-size:12px;line-height:1.5;margin-top:15px}.error{color:var(--red);font-size:13px;min-height:18px;margin:8px 0}
+.app{min-height:100vh;display:grid;grid-template-columns:250px 1fr}.sidebar{background:linear-gradient(180deg,#06132d,#0c2146);color:#fff;padding:22px 16px;display:flex;flex-direction:column;gap:18px}.logo{font-size:25px;font-weight:900;text-align:center;letter-spacing:-1px;padding:6px}.logo span{color:var(--gold)}.logo small{display:block;font-size:11px;font-weight:400;letter-spacing:2px;color:#c9d4ea;margin-top:4px}.nav{display:grid;gap:8px}.nav button{background:transparent;border:0;color:#e9eef8;text-align:left;padding:13px 14px;border-radius:12px;font-weight:700}.nav button.active,.nav button:hover{background:linear-gradient(100deg,var(--gold),#ffa800);color:#101a31}.sidebottom{margin-top:auto}.profile{border:1px solid #51658c;border-radius:15px;padding:14px;text-align:center;font-size:13px}.profile strong{display:block;font-size:16px;margin:7px 0}.logout{margin-top:10px;background:transparent;border:1px solid var(--gold);color:var(--gold);padding:8px 15px;border-radius:10px}.main{min-width:0}.topbar{background:linear-gradient(110deg,#071633,#102b58);color:#fff;padding:20px 28px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:3px solid var(--gold)}.shop-title{font-size:clamp(22px,3vw,34px);font-weight:900}.shop-title span{color:var(--gold)}.topdate{font-size:13px;color:#d7e1f4}.content{padding:24px;max-width:1500px;margin:auto}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:20px}.stat{background:linear-gradient(120deg,#102650,#071633);color:#fff;padding:19px;border-radius:16px;box-shadow:var(--shadow)}.stat small{color:#d0d9eb}.stat strong{display:block;font-size:24px;margin-top:9px}.panel{background:#fff;border-radius:19px;padding:22px;box-shadow:var(--shadow);margin-bottom:20px;border-top:4px solid var(--gold)}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:17px}.panel h2{margin:0;font-size:22px}.muted{color:var(--muted);font-size:13px}.sale-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.sale-grid .field{margin:0}.qtybox{display:flex;gap:8px}.qtybox button{width:48px;border:0;border-radius:10px;background:#e8edfa;font-size:22px;font-weight:900}.calc{padding:13px;border-radius:12px;background:#e5f7ec;color:#126535;font-weight:900;font-size:20px}.customer-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:16px}.sale-actions{margin-top:17px}.receipt{border:1px dashed #9ba8c5;border-radius:14px;padding:20px;margin-top:16px;background:#fff}.receipt-top{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed #aab5cc;padding-bottom:13px}.receipt h3{margin:0;font-size:21px}.receipt table{width:100%;border-collapse:collapse;margin:14px 0}.receipt td,.receipt th{text-align:left;padding:9px 5px;border-bottom:1px solid #edf0f7;font-size:13px}.receipt .right{text-align:right}.receipt-total{font-weight:900;font-size:17px}.receipt-actions{display:flex;gap:8px}.secondary{border:1px solid var(--line);background:#fff;padding:10px 14px;border-radius:10px;font-weight:700;color:var(--ink)}.danger{color:var(--red);border-color:#f0c5c8}.table-wrap{overflow:auto}table.data{width:100%;border-collapse:collapse;min-width:540px}table.data th,table.data td{padding:12px 10px;text-align:left;border-bottom:1px solid #edf0f7;font-size:14px}table.data th{color:#65718a;background:#f7f9fd}.badge{background:#fff2c4;color:#745400;padding:5px 9px;border-radius:20px;font-size:12px;font-weight:800}.two{display:grid;grid-template-columns:1fr 1fr;gap:15px}.empty{text-align:center;padding:25px;color:var(--muted)}.mobile-menu{display:none}.toast{position:fixed;bottom:20px;right:20px;background:#102650;color:white;padding:13px 18px;border-radius:12px;box-shadow:var(--shadow);z-index:9}.guide li{margin:12px 0;line-height:1.5}.dark{--bg:#08152d;--paper:#102246;--ink:#f1f4fc;--line:#30466c;--muted:#b4c1d8}.dark .panel,.dark .receipt,.dark .field input,.dark .field select,.dark .control,.dark .secondary{background:#102246;color:#f1f4fc;border-color:#30466c}.dark .panel,.dark .receipt{color:#f1f4fc}.dark table.data th{background:#172e55;color:#d9e2f4}.dark table.data td{border-color:#30466c}.dark .calc{background:#173d32;color:#a9f0c4}.dark .qtybox button{background:#263e66;color:white}
+@media(max-width:850px){.app{grid-template-columns:1fr}.sidebar{padding:12px;gap:10px}.logo{display:none}.nav{display:flex;overflow:auto}.nav button{white-space:nowrap;padding:11px}.sidebottom{display:none}.topbar{padding:16px}.content{padding:14px}.mobile-menu{display:block}.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:1/-1}}
+@media(max-width:560px){.stats{grid-template-columns:1fr 1fr}.stat{padding:14px}.stat strong{font-size:19px}.sale-grid,.customer-grid,.two{grid-template-columns:1fr}.panel{padding:15px}.topdate{display:none}.receipt-top{flex-direction:column}.receipt-actions{flex-wrap:wrap}}
+@media print{body{background:#fff}.sidebar,.topbar,.stats,.panel:not(.receipt-panel),.receipt-actions,.no-print{display:none!important}.app{display:block}.content{padding:0}.receipt-panel{box-shadow:none;border:0;padding:0}.receipt{border:0}.main{display:block}}
 </style>
 </head>
 <body>
-<div id="loginScreen" class="login">
-  <div class="panel">
-    <div class="brand"><div class="logo">🛍</div><div><div class="shopname">Easy<span style="color:#dba900">Business</span></div><div class="tagline">SELL • MANAGE • GROW</div></div></div>
-    <h1 id="authTitle">Create your shop</h1>
-    <p class="hint">Set up your shop to start using EasyBusiness.</p>
-    <div id="registerFields">
-      <label class="fieldlabel">Shop name</label><input class="input" id="regShop" placeholder="e.g. Ariane Shop">
-      <label class="fieldlabel">Shop phone</label><input class="input" id="regPhone" placeholder="Shop phone number">
-    </div>
-    <label class="fieldlabel">Username</label><input class="input" id="authUser" placeholder="Choose a username" autocomplete="username">
-    <label class="fieldlabel">Password</label><input class="input" id="authPass" type="password" placeholder="At least 8 characters" autocomplete="new-password">
-    <button class="complete" id="authButton" onclick="authenticate()">Create Shop</button>
-    <p class="hint" id="authSwitch">Already registered? <a href="#" onclick="toggleAuth();return false">Log in</a></p>
-    <p class="hint">Demo version: your records stay in this browser on this device.</p>
-  </div>
+<div id="auth" class="auth-wrap">
+ <div class="auth-card">
+  <div class="brand">Easy<span>Business</span></div><div class="tag">SELL • MANAGE • GROW</div>
+  <h2 id="authHeading">Create your shop account</h2><p class="sub" id="authSub">Set up your business workspace in a few steps.</p>
+  <form id="authForm">
+   <div id="registerFields">
+    <div class="field"><label>Shop name</label><input id="shopInput" placeholder="e.g. Ariane Shop" required maxlength="60"></div>
+    <div class="field"><label>Shop phone number</label><input id="phoneInput" placeholder="e.g. 0999 123 456" required maxlength="25"></div>
+   </div>
+   <div class="field"><label>Your username</label><input id="userInput" placeholder="Enter your username" required maxlength="30" autocomplete="username"></div>
+   <div class="field"><label>Password</label><input id="passInput" type="password" placeholder="At least 6 characters" required minlength="6" autocomplete="current-password"></div>
+   <div class="error" id="authError"></div><button class="primary wide" id="authSubmit" type="submit">Create Shop & Open Dashboard</button>
+  </form>
+  <p class="switch" id="authSwitch">Already registered? <button class="link" id="switchBtn" type="button">Log in</button></p>
+  <div class="notice">Important: this version stores its demo data in this browser on this device. It is not yet a cloud-backed multi-device business system.</div>
+ </div>
 </div>
 <div id="app" class="app hidden">
-<header class="top">
-  <div class="brandrow">
-    <div class="brand"><div class="logo">🛍</div><div><div class="shopname" id="shopTitle">My Shop</div><div class="tagline">SELL • MANAGE • GROW</div></div></div>
-    <div class="topright"><button class="round" title="Toggle dark mode" onclick="toggleDark()">☾</button><img id="profileTop" class="profile" alt="Profile" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Ccircle cx='40' cy='40' r='40' fill='%23e8edf8'/%3E%3Ccircle cx='40' cy='29' r='14' fill='%23909bb2'/%3E%3Cpath d='M12 76c2-18 13-27 28-27s26 9 28 27' fill='%23909bb2'/%3E%3C/svg%3E"></div>
-  </div>
-  <nav class="nav" id="topNav">
-    <button class="active" data-tab="workflow" onclick="showTab('workflow')"><span>🛒</span>Workflow</button>
-    <button data-tab="products" onclick="showTab('products')"><span>📦</span>Products</button>
-    <button data-tab="payment" onclick="showTab('payment')"><span>💳</span>Payment</button>
-    <button data-tab="guide" onclick="showTab('guide')"><span>📖</span>User Guide</button>
-    <button data-tab="settings" onclick="showTab('settings')"><span>⚙️</span>Settings</button>
+ <aside class="sidebar">
+  <div class="logo">Easy<span>Business</span><small>SELL • MANAGE • GROW</small></div>
+  <nav class="nav" id="nav">
+   <button class="active" data-page="workflow">▣ &nbsp; Workflow</button><button data-page="products">◇ &nbsp; Products</button><button data-page="payment">▤ &nbsp; Payment</button><button data-page="guide">▧ &nbsp; User Guide</button><button data-page="settings">⚙ &nbsp; Settings</button>
   </nav>
-</header>
-<main class="wrap">
-<section id="tab-workflow">
-  <div class="pagehead"><h1>Workflow</h1><span class="date" id="todayDate"></span></div>
-  <div class="stats">
-    <div class="stat"><small>Today's sales</small><strong id="todaySales">MK 0</strong></div>
-    <div class="stat"><small>Products</small><strong id="productCount">0</strong></div>
-    <div class="stat"><small>Low stock</small><strong id="lowStock">0</strong></div>
-  </div>
-  <div class="workflowgrid">
-    <div class="maincol">
-      <div class="panel">
-        <div class="paneltitle"><div class="panelicon">🛒</div><div><h2>Sell a product</h2><p>Quick and easy checkout</p></div></div>
-        <label class="fieldlabel" for="saleProduct">Select product</label><select id="saleProduct" onchange="calculateSale()"><option value="">Choose a product</option></select>
-        <div class="grid2">
-          <div><label class="fieldlabel">Quantity</label><div class="qtyrow"><button onclick="changeQty(-1)" aria-label="Decrease quantity">−</button><strong id="qtyValue">1</strong><button onclick="changeQty(1)" aria-label="Increase quantity">+</button></div></div>
-          <div><label class="fieldlabel" for="cashReceived">Cash received (MK)</label><input class="input" type="number" min="0" id="cashReceived" placeholder="Enter cash" oninput="calculateSale()"></div>
-        </div>
-        <div class="changebox"><small id="totalLabel">TOTAL: MK 0</small><strong id="changeValue">Change: MK 0</strong></div>
-        <div class="customerbox">
-          <h3>Customer details <span style="font-weight:400;color:var(--muted)">(optional)</span></h3>
-          <div class="grid2">
-            <div><label class="fieldlabel" for="customerName">Customer name</label><input class="input" id="customerName" placeholder="Customer name"></div>
-            <div><label class="fieldlabel" for="customerPhone">Phone number</label><input class="input" id="customerPhone" type="tel" placeholder="Phone number"></div>
-          </div>
-        </div>
-        <button class="complete" onclick="completeSale()">✓ &nbsp; Complete Sale</button>
-        <div class="hint">A receipt will appear below after the sale.</div>
-      </div>
-      <div class="panel" id="receiptPanel">
-        <h2 style="margin:0 0 10px">Latest receipt</h2>
-        <div id="receipt" class="receipt"><div id="receiptContent"></div><div class="receipt-actions"><button class="btn primary" onclick="printReceipt()">🖨 Print receipt</button><button class="btn" onclick="downloadReceipt()">⬇ Save receipt</button></div></div>
-        <div id="noReceipt" class="empty">No sale yet. Your receipt will show here.</div>
-      </div>
+  <div class="sidebottom"><div class="profile">WELCOME BACK<strong id="sideShop">My Shop</strong><span id="sideUser"></span><br><button class="logout" id="logoutBtn">↪ Log out</button></div></div>
+ </aside>
+ <main class="main">
+  <header class="topbar"><div><div class="shop-title" id="headerShop">My <span>Shop</span></div><div class="topdate">Your Business, Our Priority</div></div><div class="topdate" id="today"></div></header>
+  <div class="content">
+   <section class="stats">
+    <div class="stat"><small>Today's Sales</small><strong id="todaySales">MK 0</strong></div>
+    <div class="stat"><small>Products in Store</small><strong id="productCount">0</strong></div>
+    <div class="stat"><small>Sales Completed</small><strong id="salesCount">0</strong></div>
+   </section>
+   <section id="page-workflow">
+    <div class="panel"><div class="panel-head"><div><h2>🛒 Sell Product</h2><span class="muted">Quick and easy sale</span></div></div>
+     <div class="sale-grid">
+      <div class="field"><label>Select Product</label><select class="control" id="saleProduct"></select></div>
+      <div class="field"><label>Quantity</label><div class="qtybox"><button id="minusQty" type="button">−</button><input class="control" id="saleQty" type="number" min="1" value="1"><button id="plusQty" type="button">+</button></div></div>
+      <div class="field"><label>Cash Received (MK)</label><input class="control" id="cashInput" type="number" min="0" placeholder="Enter amount"></div>
+      <div class="field"><label>Change</label><div class="calc" id="changeBox">MK 0</div></div>
+     </div>
+     <div class="customer-grid"><div class="field"><label>Customer Name (Optional)</label><input class="control" id="customerName" placeholder="Enter customer name"></div><div class="field"><label>Phone Number (Optional)</label><input class="control" id="customerPhone" placeholder="Enter phone number"></div></div>
+     <p class="muted" id="saleSummary">Select a product to see the total.</p><div class="sale-actions"><button class="primary wide" id="completeSale">✓ &nbsp; COMPLETE SALE</button></div>
     </div>
-    <div class="maincol">
-      <div class="panel"><div class="paneltitle"><div class="panelicon">📦</div><div><h2>Stock summary</h2><p>Products that need attention</p></div></div><div id="stockSummary" class="empty">Add products to see stock here.</div><button class="btn" onclick="showTab('products')">Manage products →</button></div>
-      <div class="panel"><div class="paneltitle"><div class="panelicon">🧾</div><div><h2>Recent sales</h2><p>Your latest transactions</p></div></div><div id="recentSales" class="empty">No sales recorded yet.</div><button class="btn" onclick="showTab('reports')">View sales history →</button></div>
+    <div class="panel receipt-panel"><div class="panel-head"><div><h2>🧾 Receipt</h2><span class="muted">Your latest completed sale</span></div><div class="receipt-actions"><button class="secondary" id="printReceipt">Print</button><button class="primary" id="saveReceipt">Save receipt</button></div></div><div id="receiptArea" class="empty">Your receipt will appear here after you complete a sale.</div></div>
+   </section>
+   <section id="page-products" class="hidden">
+    <div class="panel"><div class="panel-head"><div><h2>Products</h2><span class="muted">Add products, set prices and track stock.</span></div></div>
+     <form id="productForm" class="two"><div class="field"><label>Product name</label><input id="newProductName" required placeholder="e.g. Coca-Cola"></div><div class="field"><label>Price (MK)</label><input id="newProductPrice" type="number" min="1" required placeholder="1000"></div><div class="field"><label>Stock quantity</label><input id="newProductStock" type="number" min="0" required placeholder="20"></div><div class="field"><label>&nbsp;</label><button class="primary" type="submit">＋ Add Product</button></div></form>
     </div>
+    <div class="panel"><h2>Product list</h2><div class="table-wrap"><table class="data"><thead><tr><th>Product</th><th>Price</th><th>Stock</th><th>Action</th></tr></thead><tbody id="productRows"></tbody></table></div></div>
+   </section>
+   <section id="page-payment" class="hidden"><div class="panel"><h2>Payment & Plan</h2><p class="muted">Subscription information entered for this demo.</p><div class="stat"><small>Selected plan</small><strong>Premium Plan</strong><small>MK 500,000 • Weekly (as configured)</small></div><div class="field"><label>Payment contact</label><input class="control" value="0993504480" readonly></div><div class="notice">This screen does not process or verify payments. Do not send money based only on this demo screen. Add a trusted payment provider and server-side verification before using it commercially.</div></div></section>
+   <section id="page-guide" class="hidden"><div class="panel guide"><h2>How to use EasyBusiness</h2><ol><li><b>Add products:</b> open Products, enter the product name, price and stock, then tap Add Product.</li><li><b>Make a sale:</b> return to Workflow, select a product and enter the quantity.</li><li><b>Receive payment:</b> enter the cash received. The website calculates the change.</li><li><b>Complete sale:</b> tap Complete Sale. The receipt appears underneath.</li><li><b>Print or save:</b> use the receipt buttons to print or save a copy.</li><li><b>Log in later:</b> log out, then use your username and password on this same browser.</li></ol><div class="notice">Keep a separate backup of important business records. Clearing browser data can erase this demo's saved records.</div></div></section>
+   <section id="page-settings" class="hidden"><div class="panel"><h2>Shop Settings</h2><div class="field"><label>Shop name</label><input class="control" id="settingsShop"></div><div class="field"><label>Shop phone</label><input class="control" id="settingsPhone"></div><button class="primary" id="saveSettings">Save shop details</button><hr style="border:0;border-top:1px solid var(--line);margin:22px 0"><div class="field"><label>Appearance</label><select class="control" id="themeSelect"><option value="light">Light mode</option><option value="dark">Dark mode</option></select></div><div class="field"><label>Change password</label><input class="control" id="newPassword" type="password" minlength="6" placeholder="Enter a new password"></div><button class="secondary" id="changePassword">Update password</button><div class="notice">This demo saves data only in this browser. For a real shop network, online accounts, secure customer records and backups, a protected server/database is required.</div></div></section>
   </div>
-</section>
-<section id="tab-products" class="hidden">
-  <div class="pagehead"><h1>Products</h1><button class="btn gold" onclick="openProductForm()">＋ Add product</button></div>
-  <div class="panel"><div class="toolbar"><input class="input" id="productSearch" placeholder="Search products..." oninput="renderProducts()"></div><div class="tablewrap"><table class="data"><thead><tr><th>Product</th><th>Selling price</th><th>Stock</th><th>Action</th></tr></thead><tbody id="productRows"></tbody></table></div><div id="productEmpty" class="empty hidden">No products yet. Add your first product.</div></div>
-</section>
-<section id="tab-payment" class="hidden">
-  <div class="pagehead"><h1>Payment</h1></div>
-  <div class="panel"><div class="paneltitle"><div class="panelicon">💳</div><div><h2>Weekly subscription</h2><p>Subscription payment information</p></div></div>
-    <div class="notice">Subscription terms and payment details must be confirmed by the service owner before collecting money. This demo does not process or verify payments.</div>
-    <h2 style="margin:18px 0 5px">Weekly subscription</h2><p style="font-size:22px;font-weight:bold;margin:0">MK 500,000 / 7 days</p>
-    <h2 style="margin:18px 0 5px">Payment number</h2><p id="paymentNumber" style="font-size:22px;font-weight:bold;margin:0">0993504480</p>
-    <p class="hint">Check the amount and recipient carefully before sending. This demo cannot confirm whether a payment has been received.</p>
-    <div class="settingsrow"><span>Subscription status</span><strong class="pill">Demo mode</strong></div>
-    <div class="settingsrow"><span>Payment verification</span><strong>Manual</strong></div>
-  </div>
-</section>
-<section id="tab-guide" class="hidden">
-  <div class="pagehead"><h1>User Guide</h1></div>
-  <div class="panel guide"><h2>How to use EasyBusiness</h2><ol><li><b>Add products:</b> Open Products, choose Add product, then enter its name, price and stock quantity.</li><li><b>Make a sale:</b> Open Workflow, select a product, set the quantity and enter the cash received.</li><li><b>Check change:</b> The total and change are calculated automatically. Cash received must cover the total.</li><li><b>Customer details:</b> Name and phone number are optional and are kept separate.</li><li><b>Complete sale:</b> Tap Complete Sale. Stock is reduced and the receipt appears below.</li><li><b>Print receipt:</b> Use Print receipt to print or choose Save as PDF in your browser's print options.</li><li><b>Settings:</b> Change your password, profile picture, language and display mode.</li></ol></div>
-</section>
-<section id="tab-settings" class="hidden">
-  <div class="pagehead"><h1>Settings</h1></div>
-  <div class="panel">
-    <h2>Shop details</h2><label class="fieldlabel">Shop name</label><input class="input" id="settingShop"><label class="fieldlabel">Shop phone</label><input class="input" id="settingPhone"><button class="btn gold" style="margin-top:12px" onclick="saveShopSettings()">Save shop details</button>
-  </div>
-  <div class="panel">
-    <h2>Account</h2><label class="fieldlabel">New password</label><input class="input" id="newPassword" type="password" placeholder="At least 8 characters"><button class="btn" style="margin-top:12px" onclick="changePassword()">Change password</button>
-    <div class="settingsrow"><div><b>Profile picture</b><div class="hint">Choose a picture from your device</div></div><input id="profileUpload" type="file" accept="image/*" style="max-width:145px" onchange="changeProfile(event)"></div>
-    <div class="settingsrow"><div><b>Dark mode</b><div class="hint">Switch appearance</div></div><button id="darkSwitch" class="switch" onclick="toggleDark()"></button></div>
-    <div class="settingsrow"><div><b>Language</b><div class="hint">English / Chichewa (basic labels)</div></div><select id="languageSelect" style="width:auto" onchange="setLanguage(this.value)"><option value="en">English</option><option value="ny">Chichewa</option></select></div>
-    <button class="btn danger" style="margin-top:15px" onclick="logout()">Log out</button>
-  </div>
-  <div class="panel"><h2>Data backup</h2><p class="hint">Download a copy of your products and sales. Keep it somewhere safe.</p><button class="btn" onclick="backupData()">Download backup</button><label class="btn" style="display:inline-block;margin-left:6px">Restore backup<input type="file" accept="application/json" hidden onchange="restoreData(event)"></label></div>
-</section>
-<section id="tab-reports" class="hidden"><div class="pagehead"><h1>Sales history</h1><button class="btn" onclick="exportSales()">Export CSV</button></div><div class="panel"><div class="tablewrap"><table class="data"><thead><tr><th>Receipt</th><th>Date</th><th>Customer</th><th>Total</th><th>Action</th></tr></thead><tbody id="salesRows"></tbody></table></div><div id="salesEmpty" class="empty">No sales recorded yet.</div></div></section>
-</main>
+ </main>
 </div>
-<div id="modalHost"></div><div id="toastHost"></div>
+<div id="toast" class="toast hidden"></div>
 <script>
-const KEY='easybusiness_v1';
-let data=null,qty=1,registerMode=true,currentReceipt=null;
 const $=id=>document.getElementById(id);
+const ACCOUNT='easybusiness_account_v3', DATA='easybusiness_data_v3', SESSION='easybusiness_session_v3';
+let account=null, data=null, registerMode=true, latestReceipt=null;
 const money=n=>'MK '+Number(n||0).toLocaleString('en-US');
-const escapeHtml=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function load(){
-  try { data = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch(e) { data = null; }
-  if (data && data.shop && sessionStorage.getItem('ebLoggedIn') === '1') {
-    $('loginScreen').classList.ad
+const safe=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const todayKey=()=>new Date().toISOString().slice(0,10);
+function toast(msg){$('toast').textContent=msg;$('toast').classList.remove('hidden');setTimeout(()=>$('toast').classList.add('hidden'),2600)}
+function loadStore(){try{account=JSON.parse(localStorage.getItem(ACCOUNT)||'null');data=JSON.parse(localStorage.getItem(DATA)||'null')}catch(e){account=null;data=null}}
+function saveData(){localStorage.setItem(DATA,JSON.stringify(data))}
+function showAuth(mode){registerMode=mode;$('auth').classList.remove('hidden');$('app').classList.add('hidden');$('authError').textContent='';$('registerFields').classList.toggle('hidden',!mode);$('authHeading').textContent=mode?'Create your shop account':'Welcome back';$('authSub').textContent=mode?'Set up your business workspace in a few steps.':'Log in to open your shop dashboard.';$('authSubmit').textContent=mode?'Create Shop & Open Dashboard':'Log In';$('authSwitch').innerHTML=mode?'Already registered? <button class="link" id="switchBtn" type="button">Log in</button>':'New to EasyBusiness? <button class="link" id="switchBtn" type="button">Create shop</button>';$('switchBtn').onclick=()=>showAuth(!registerMode)}
+function openApp(){if(!account||!data){showAuth(true);return}$('auth').classList.add('hidden');$('app').classList.remove('hidden');$('headerShop').innerHTML=safe(account.shop).replace(/ (.*)/,' <span>$1</span>');$('sideShop').textContent=account.shop;$('sideUser').textContent='@'+account.username;$('today').textContent=new Date().toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short',year:'numeric'});$('settingsShop').value=account.shop;$('settingsPhone').value=account.phone||'';renderAll();showPage('workflow')}
+async function hash(p){if(!crypto?.subtle)throw new Error('Please open this website using its HTTPS address in Chrome. Password security is not available in this preview.');const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(p));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+$('authForm').addEventListener('submit',async e=>{e.preventDefault();$('authError').textContent='';const pass=$('passInput').value;try{const passwordHash=await hash(pass);if(registerMode){const shop=$('shopInput').value.trim(),phone=$('phoneInput').value.trim(),username=$('userInput').value.trim().toLowerCase();if(!shop||!phone||!username)throw Error('Please complete all shop details.');if(localStorage.getItem(ACCOUNT))throw Error('An account already exists in this browser. Please log in.');account={shop,phone,username,passwordHash};data={products:[],sales:[],receiptNo:0,theme:'light'};localStorage.setItem(ACCOUNT,JSON.stringify(account));saveData();sessionStorage.setItem(SESSION,'yes');$('passInput').value='';openApp();toast('Shop created. You are now logged in!')}else{loadStore();if(!account)throw Error('No shop account found in this browser. Please create your shop first.');if(account.username!==$('userInput').value.trim().toLowerCase()||account.passwordHash!==passwordHash)throw Error('Incorrect username or password.');if(!data)data={products:[],sales:[],receiptNo:0,theme:'light'};sessionStorage.setItem(SESSION,'yes');$('passInput').value='';openApp();toast('Welcome back!')}}catch(err){$('authError').textContent=err.message||'Something went wrong.'}});
+function showPage(page){document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));['workflow','products','payment','guide','settings'].forEach(p=>$('page-'+p).classList.toggle('hidden',p!==page));if(page==='products')renderProducts()}
+$('nav').addEventListener('click',e=>{const b=e.target.closest('button[data-page]');if(b)showPage(b.dataset.page)});
+$('logoutBtn').onclick=()=>{sessionStorage.removeItem(SESSION);showAuth(false);$('userInput').value=account?.username||'';toast('You have logged out.')};
+function renderAll(){data.products=data.products||[];data.sales=data.sales||[];renderProducts();renderSaleSelect();renderStats();$('themeSelect').value=data.theme||'light';document.body.classList.toggle('dark',data.theme==='dark')}
+function renderStats(){const sales=data.sales.filter(s=>s.date===todayKey());$('todaySales').textContent=money(sales.reduce((a,s)=>a+s.total,0));$('productCount').textContent=data.products.length;$('salesCount').textContent=data.sales.length}
+function renderProducts(){$('productRows').innerHTML=data.products.length?data.produc
