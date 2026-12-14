@@ -127,4 +127,7 @@ let data=null,qty=1,registerMode=true,currentReceipt=null;
 const $=id=>document.getElementById(id);
 const money=n=>'MK '+Number(n||0).toLocaleString('en-US');
 const escapeHtml=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function load(){try{data=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){data=null}if(data&&data.shop&&sessionStorage.getItem('ebLoggedIn')==='1'){$('loginScreen').classList.add('hidden');$('app').classList.rem
+function load(){
+  try { data = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch(e) { data = null; }
+  if (data && data.shop && sessionStorage.getItem('ebLoggedIn') === '1') {
+    $('loginScreen').classList.ad
